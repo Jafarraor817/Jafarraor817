@@ -1,10 +1,10 @@
 - 👋 Hi, I’m @Jafarraor817
-- 👀 I’m interested in Data Science
+- 👀 I’m interested in Intelligence analysis
 - 🌱 I’m currently learning the basics of the field
 - 💞️ I’m looking to collaborate on basic projects
-- 📫 How to reach me: Here is probably best
+- 📫 How to reach me: 
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: I am transferring from clinical psychology to data science
+- ⚡ Fun fact: 
 
 <!---
 Jafarraor817/Jafarraor817 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
